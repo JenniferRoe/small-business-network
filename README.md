@@ -41,7 +41,7 @@ Das Standard-Gateway aller Endgeräte ist die IP-Adresse des Routers: `192.168.1
 
 ## VLAN Konfiguration
 
-![VLAN Übersicht](images/vlan.png)
+![VLAN Übersicht](images/VLAN.png)
 
 ## Routing Konfiguration
 
