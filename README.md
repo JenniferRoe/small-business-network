@@ -39,6 +39,22 @@ Das Standard-Gateway aller Endgeräte ist die IP-Adresse des Routers: `192.168.1
 
 ![Netzwerktopologie](images/topology.png)
 
+## VLAN Konfiguration
+
+![VLAN Übersicht](images/vlan.png)
+
+## Routing Konfiguration
+
+![Routing](images/VLAN_brief.png)
+
+## Switch Konfiguration
+
+![Switch](images/interface_brief.png)
+
+## Verbindungstest
+
+![Ping Test](images/ping.png)
+
 ## Router-Konfiguration
 
 Für die Konfiguration wurde die Schnittstelle `GigabitEthernet0/0` verwendet. Dort wurde die IP-Adresse gesetzt und das Interface aktiviert.
